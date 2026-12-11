@@ -2,7 +2,7 @@
 const ExamConfig = (() => {
     const firstYear = 2022;
     const latest = {
-        sat: { year: "2027", month: "9" },
+        sat: { year: "2027", month: "11" },
         school: { year: "2026", month: "10" },
     };
     const baseInquirySubjects = [
@@ -20,9 +20,9 @@ const ExamConfig = (() => {
         { year: "2028", months: ["6"], types: ["sat"], date: "na월 na일(na)" },
         { year: "2027", months: ["7"], date: "na월 na일(na)" },
         { year: "2027", months: ["9"], types: ["1st", "2nd"], date: "na월 na일(na)" },
-        { year: "2028", months: ["9"], types: ["sat"], date: "na월 na일(화)" },
-        { year: "2027", months: ["10"], date: "na월 na일(목)" },
-        { year: "2027", months: ["11"], types: ["sat"], date: "12월 11일(금)" },
+        { year: "2028", months: ["9"], types: ["sat"], date: "na월 na일(na)" },
+        { year: "2027", months: ["10"], date: "na월 na일(na)" },
+        { year: "2028", months: ["11"], types: ["sat"], date: "na월 na일(na)" },
     ];
 
     function getLatest(type) {
